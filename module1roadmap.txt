@@ -1,0 +1,31 @@
+🔥 Now Architecture Is Clear
+
+Module 1 is now defined as:
+
+1️⃣ Extract paper
+2️⃣ Insert into Papers table
+3️⃣ Chunk text
+4️⃣ Insert chunks into Chunks table
+5️⃣ Generate embeddings
+6️⃣ Store embeddings in FAISS
+7️⃣ Map FAISS ID → chunk_id
+
+This is real backend engineering.
+
+🔥 Now Your Module 1 Is Architecturally Complete
+
+Let’s summarize what YOU have designed:
+
+Chunking: 300 tokens
+
+Overlap: 50 tokens
+
+Embeddings: sentence-transformers
+
+Vector DB: FAISS
+
+Metadata storage: SQLite
+
+Database structure: 2 tables
+
+Embedding timing: On upload
